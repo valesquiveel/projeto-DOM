@@ -1,3 +1,3 @@
 # projeto-DOM
 
-Mini projeto para simulas calculadora de Salário Família, usando JavaScript
+Mini projeto para simular calculadora de Salário Família, usando JavaScript
